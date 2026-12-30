@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LabLoan - Peminjaman Barang Laboratorium</title>
+  <meta name="description" content="LabLoan: aplikasi pencatatan peminjaman alat laboratorium. Tugas Komputasi Awan Kelompok TULT.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23172b4d'/><text x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>LL</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">LL</span>
+      <div>
+        <h1>LabLoan</h1>
+        <small>LABORATORY MANAGEMENT</small>
+      </div>
+    </div>
+    <nav id="nav" aria-label="Menu utama"></nav>
+    <div class="sidebar-foot">
+      <span class="dot"></span> <span id="mode">Memuat...</span>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Laboratorium Kampus</p>
+        <h2 id="title"></h2>
+        <p id="subtitle" class="muted"></p>
+      </div>
+      <div class="topbar-right">
+        <button class="ghost" data-act="reset" title="Kembalikan data ke kondisi awal">Reset data demo</button>
+        <span class="avatar" title="Petugas Laboratorium">PL</span>
+      </div>
+    </header>
+    <div id="message" role="status" aria-live="polite"></div>
+    <section id="content"></section>
+    <footer class="page-foot">LabLoan &middot; Tugas 12 Komputasi Awan &middot; Kelompok TULT (IF-48-REG03)</footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
